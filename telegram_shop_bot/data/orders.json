@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "user_id": 7333980974,
+        "address": "Сдек",
+        "items": [
+            {
+                "name": "510",
+                "quantity": 1,
+                "price": 60.0
+            }
+        ],
+        "total_amount": 60.0,
+        "status": "processing"
+    }
+]

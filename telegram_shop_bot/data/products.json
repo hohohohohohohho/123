@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "name": "510",
+        "description": "123 тест",
+        "photo": "AgACAgIAAxkBAAMoaQTA80RpdjA0uZohFSbIVa9ueV0AAhACMhuMIShIooFz1uIe9VQBAAMCAAN4AAM2BA",
+        "price": 60.0,
+        "category_id": 1
+    }
+]
